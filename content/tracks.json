@@ -1,0 +1,5 @@
+[
+  { "slug": "lingua", "name": "Língua", "position": 1 },
+  { "slug": "gramatica", "name": "Gramática", "position": 2 },
+  { "slug": "literatura", "name": "Literatura", "position": 3 }
+]

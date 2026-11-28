@@ -1,0 +1,78 @@
+{
+  "slug": "crase-basica",
+  "track": "gramatica",
+  "position": 1,
+  "title": "Crase: quando usar o à",
+  "ruleSummary": "A crase é a fusão de duas letras a: a preposição a, pedida por um verbo ou nome, com o artigo feminino a.\n\nHá crase quando a palavra seguinte aceita o artigo a: vou à feira (ir a + a feira).\n\nNão há crase antes de palavra masculina: vou ao mercado (a + o).\n\nNão há crase antes de pronome pessoal: entreguei a carta a ela.\n\nNão há crase quando a palavra seguinte não aceita artigo: vou a Paris.\n\nNo plural, a forma é às: obedeço às regras.",
+  "flagConcept": "Crase é a fusão da preposição a com o artigo feminino a",
+  "exercises": [
+    {
+      "key": "gramatica.crase.01",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "prompt": "Qual frase está correta?",
+      "options": [
+        { "id": "a", "text": "Vou a feira amanhã." },
+        { "id": "b", "text": "Vou à feira amanhã." },
+        { "id": "c", "text": "Vou á feira amanhã." }
+      ],
+      "acceptedAnswers": ["b"],
+      "explanation": "Ir pede a preposição a. Feira é feminina e aceita o artigo a: as duas letras a se fundem em à. O acento grave marca a crase."
+    },
+    {
+      "key": "gramatica.crase.02",
+      "type": "true_false",
+      "difficulty": 1,
+      "prompt": "Há crase em “Vou a Paris”.",
+      "acceptedAnswers": ["false"],
+      "explanation": "Não há. Paris não aceita artigo, então não existe fusão de a com a. A frase fica assim: vou a Paris."
+    },
+    {
+      "key": "gramatica.crase.03",
+      "type": "identify_error",
+      "difficulty": 2,
+      "prompt": "Toque na palavra com acento grave que não deveria estar ali.",
+      "passage": "Entreguei a carta à ela ontem.",
+      "acceptedAnswers": ["3"],
+      "explanation": "Diante de pronome pessoal, como ela, não há crase: entreguei a carta a ela."
+    },
+    {
+      "key": "gramatica.crase.04",
+      "type": "fill_blank",
+      "difficulty": 2,
+      "prompt": "Complete a frase: “Vamos ____ escola amanhã.”",
+      "options": [
+        { "id": "a", "text": "a" },
+        { "id": "b", "text": "à" },
+        { "id": "c", "text": "ao" }
+      ],
+      "acceptedAnswers": ["b"],
+      "explanation": "Ir pede a preposição a, e escola é feminina e aceita o artigo a: a + a = à. Ao seria a + o, usado antes de palavra masculina."
+    },
+    {
+      "key": "gramatica.crase.05",
+      "type": "rewrite",
+      "difficulty": 2,
+      "prompt": "Reescreva a frase corrigindo o que faltar.",
+      "passage": "Obedeço as regras da casa.",
+      "acceptedAnswers": [
+        "Obedeço às regras da casa.",
+        "Obedeço às regras da casa"
+      ],
+      "explanation": "Obedecer pede a preposição a. Regras é feminina plural, então a + as = às."
+    },
+    {
+      "key": "gramatica.crase.06",
+      "type": "flag",
+      "difficulty": 2,
+      "prompt": "Digite de memória o conceito de crase.",
+      "acceptedAnswers": [
+        "Crase é a fusão da preposição a com o artigo feminino a",
+        "Crase é a fusão da preposição a com o artigo feminino a.",
+        "Crase é a fusão da preposição a com o artigo a",
+        "Crase é a fusão da preposição a com o artigo a."
+      ],
+      "explanation": "Crase é a fusão da preposição a com o artigo feminino a. O acento grave marca essa fusão: à, às."
+    }
+  ]
+}

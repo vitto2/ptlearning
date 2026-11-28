@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Fonte do sistema: nada é baixado de fora no build nem no celular. */
+@theme {
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}

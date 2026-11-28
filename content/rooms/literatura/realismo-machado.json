@@ -1,0 +1,78 @@
+{
+  "slug": "realismo-machado",
+  "track": "literatura",
+  "position": 1,
+  "title": "Realismo e Machado de Assis",
+  "ruleSummary": "O Realismo começou no Brasil em 1881, com Memórias Póstumas de Brás Cubas, de Machado de Assis. O movimento observa a sociedade com mais crítica e menos idealização: retrata a vaidade, a hipocrisia e as relações de interesse.\n\nMachado de Assis (1839–1908) é o principal nome do Realismo brasileiro. Obras de destaque: Memórias Póstumas de Brás Cubas (1881), Quincas Borba (1891) e Dom Casmurro (1899).\n\nDom Casmurro é narrado em primeira pessoa por Bento Santiago, que conta a história do próprio casamento.",
+  "flagConcept": "Realismo",
+  "exercises": [
+    {
+      "key": "literatura.realismo.01",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "prompt": "Qual destas obras é de Machado de Assis?",
+      "options": [
+        { "id": "a", "text": "Iracema" },
+        { "id": "b", "text": "Dom Casmurro" },
+        { "id": "c", "text": "Os sertões" }
+      ],
+      "acceptedAnswers": ["b"],
+      "explanation": "Dom Casmurro, de 1899, é de Machado de Assis. Iracema é de José de Alencar, do Romantismo. Os sertões é de Euclides da Cunha."
+    },
+    {
+      "key": "literatura.realismo.02",
+      "type": "true_false",
+      "difficulty": 1,
+      "prompt": "Memórias Póstumas de Brás Cubas, de 1881, é considerada o marco inicial do Realismo no Brasil.",
+      "acceptedAnswers": ["true"],
+      "explanation": "Verdadeiro. A obra de 1881 é o marco inicial do Realismo brasileiro, e Machado de Assis é o principal nome do movimento."
+    },
+    {
+      "key": "literatura.realismo.03",
+      "type": "fill_blank",
+      "difficulty": 2,
+      "prompt": "Complete a frase: “Dom Casmurro é narrado em primeira pessoa por ____.”",
+      "options": [
+        { "id": "a", "text": "Brás Cubas" },
+        { "id": "b", "text": "Bento Santiago" },
+        { "id": "c", "text": "Capitu" }
+      ],
+      "acceptedAnswers": ["b"],
+      "explanation": "O narrador de Dom Casmurro é Bento Santiago. Brás Cubas narra a própria história em Memórias Póstumas, e Capitu é personagem, não narradora."
+    },
+    {
+      "key": "literatura.realismo.04",
+      "type": "identify_error",
+      "difficulty": 2,
+      "prompt": "Toque na data errada.",
+      "passage": "Machado de Assis publicou Quincas Borba em 1889.",
+      "acceptedAnswers": ["7"],
+      "explanation": "Quincas Borba foi publicado em 1891, já na fase realista de Machado de Assis."
+    },
+    {
+      "key": "literatura.realismo.05",
+      "type": "rewrite",
+      "difficulty": 3,
+      "prompt": "Reescreva a frase com as maiúsculas corretas.",
+      "passage": "dom casmurro foi publicado em 1899.",
+      "acceptedAnswers": [
+        "Dom Casmurro foi publicado em 1899.",
+        "Dom Casmurro foi publicado em 1899"
+      ],
+      "explanation": "Nomes de obras e de personagens levam letra maiúscula: Dom Casmurro."
+    },
+    {
+      "key": "literatura.realismo.06",
+      "type": "flag",
+      "difficulty": 2,
+      "prompt": "Digite de memória o movimento literário que Machado de Assis representa na fase madura.",
+      "acceptedAnswers": [
+        "Realismo",
+        "Realismo.",
+        "Realismo brasileiro",
+        "Realismo brasileiro."
+      ],
+      "explanation": "Machado de Assis é o principal nome do Realismo brasileiro. Na fase madura, a crítica social e a análise psicológica do narrador ganham força."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "acentuacao-tonicas",
+  "track": "lingua",
+  "position": 1,
+  "title": "Acentuação pela sílaba tônica",
+  "ruleSummary": "Toda palavra tem uma sílaba tônica, a mais forte. Pela posição dela, a palavra é oxítona (na última sílaba), paroxítona (na penúltima) ou proparoxítona (na antepenúltima).\n\nProparoxítonas são sempre acentuadas: médico, lâmpada, público.\n\nOxítonas são acentuadas quando terminam em a, e, o, em ou ens (com ou sem s): café, você, avô, também, parabéns.\n\nParoxítonas são acentuadas quando terminam em l, n, r, x, ps, ã, ão, um ou us: fácil, hífen, caráter, tórax, bíceps, órfão, álbum, vírus. Não são acentuadas quando terminam em a, e, o, em ou ens: casa, mesa, ordem.\n\nDesde o Acordo Ortográfico de 2009, o ditongo aberto ei ou oi de paroxítona não recebe mais acento: ideia, heroico, jiboia.",
+  "flagConcept": "Proparoxítonas são sempre acentuadas",
+  "exercises": [
+    {
+      "key": "lingua.acentuacao.01",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "prompt": "Qual é a grafia correta?",
+      "options": [
+        { "id": "a", "text": "medico" },
+        { "id": "b", "text": "médico" },
+        { "id": "c", "text": "médíco" }
+      ],
+      "acceptedAnswers": ["b"],
+      "hint": "Conte as sílabas e descubra qual é a mais forte.",
+      "explanation": "Médico é proparoxítona: a sílaba forte é mé, a antepenúltima. Proparoxítonas são sempre acentuadas."
+    },
+    {
+      "key": "lingua.acentuacao.02",
+      "type": "true_false",
+      "difficulty": 1,
+      "prompt": "Toda palavra proparoxítona é acentuada.",
+      "acceptedAnswers": ["true"],
+      "explanation": "Verdadeiro. Proparoxítonas são sempre acentuadas, sem exceção: lâmpada, público, árvore."
+    },
+    {
+      "key": "lingua.acentuacao.03",
+      "type": "identify_error",
+      "difficulty": 2,
+      "prompt": "Toque na palavra que está com erro de acentuação.",
+      "passage": "O médico chegou à clinica cedo.",
+      "acceptedAnswers": ["4"],
+      "explanation": "Clínica é proparoxítona (clí-ni-ca), por isso leva acento."
+    },
+    {
+      "key": "lingua.acentuacao.04",
+      "type": "fill_blank",
+      "difficulty": 2,
+      "prompt": "Complete a frase com a grafia atual: “Tive uma ____ brilhante.”",
+      "options": [
+        { "id": "a", "text": "idéia" },
+        { "id": "b", "text": "ideia" },
+        { "id": "c", "text": "ideía" }
+      ],
+      "acceptedAnswers": ["b"],
+      "explanation": "Pela regra atual, o ei de paroxítona não recebe mais acento: ideia. A forma idéia é da grafia anterior ao Acordo de 2009."
+    },
+    {
+      "key": "lingua.acentuacao.05",
+      "type": "rewrite",
+      "difficulty": 2,
+      "prompt": "Reescreva a frase com a acentuação correta.",
+      "passage": "Ela mora perto da estacao do metro.",
+      "acceptedAnswers": [
+        "Ela mora perto da estação do metrô.",
+        "Ela mora perto da estação do metrô"
+      ],
+      "explanation": "Estação é oxítona terminada em -ão, por isso leva acento. Metrô é oxítona terminada em -ô, e também leva acento."
+    },
+    {
+      "key": "lingua.acentuacao.06",
+      "type": "flag",
+      "difficulty": 2,
+      "prompt": "Digite de memória a regra de acentuação das proparoxítonas.",
+      "acceptedAnswers": [
+        "Proparoxítonas são sempre acentuadas",
+        "Proparoxítonas são sempre acentuadas.",
+        "Toda proparoxítona é acentuada",
+        "Toda proparoxítona é acentuada."
+      ],
+      "explanation": "Proparoxítonas são sempre acentuadas: médico, lâmpada, público, árvore."
+    }
+  ]
+}
